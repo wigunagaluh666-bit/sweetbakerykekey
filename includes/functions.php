@@ -3,7 +3,11 @@ declare(strict_types=1);
 
 function url(string $path = ''): string
 {
-    return BASE_URL . ($path === '' ? '' : '/' . ltrim($path, '/'));
+    if ($path === '') {
+        return BASE_URL === '' ? '/' : BASE_URL . '/';
+    }
+
+    return BASE_URL . '/' . ltrim($path, '/');
 }
 
 function e(mixed $value): string

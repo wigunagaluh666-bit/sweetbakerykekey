@@ -2,8 +2,8 @@
 declare(strict_types=1);
 
 return [
-    'host' => 'ISI_HOST_DATABASE_DARI_PANEL_HOSTING',
-    'name' => 'ISI_NAMA_DATABASE_DARI_PANEL_HOSTING',
-    'user' => 'ISI_USERNAME_DATABASE_DARI_PANEL_HOSTING',
-    'password' => 'ISI_PASSWORD_DATABASE_YANG_SUDAH_DIROTASI',
+    'host' => 'sqlXXX.infinityfree.com',
+    'name' => 'if0_XXXXXXXX_nama_database',
+    'user' => 'if0_XXXXXXXX',
+    'password' => 'ISI_PASSWORD_DATABASE_DARI_PANEL',
 ];
