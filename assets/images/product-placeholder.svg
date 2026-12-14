@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#efe2ce"/>
+  <circle cx="400" cy="300" r="152" fill="#e0c49f"/>
+  <path d="M253 336c23-100 91-157 162-157 80 0 140 65 143 157H253Z" fill="#a96e43"/>
+  <path d="M272 332c39 20 82 26 132 26 53 0 95-9 135-29v71H272v-68Z" fill="#f3d9b8"/>
+  <circle cx="361" cy="283" r="9" fill="#f7e8d2"/><circle cx="423" cy="246" r="8" fill="#f7e8d2"/><circle cx="461" cy="300" r="9" fill="#f7e8d2"/>
+  <text x="400" y="477" text-anchor="middle" fill="#65442e" font-family="sans-serif" font-size="26" letter-spacing="4">SWEETY BAKERY</text>
+</svg>
